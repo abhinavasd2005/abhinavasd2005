@@ -48,7 +48,7 @@ A fintech payment platform supporting wallet creation, secure fund transfers, tr
 
 **Stack:** Java · Spring Boot · Spring Security · JWT · Hibernate/JPA · MySQL · Maven
 
-[🔗 GitHub](https://github.com/abhinavasd2005/FinFlow-)
+
 
 </td>
 <td width="50%" valign="top">
@@ -63,7 +63,7 @@ A distributed, event-driven order processing platform built with Apache Kafka an
 
 **Stack:** Java · Spring Boot · Apache Kafka · MySQL · Docker · Maven
 
-[🔗 GitHub](https://github.com/abhinavasd2005/Kafka-order-processing-Microservice)
+
 
 </td>
 </tr>
