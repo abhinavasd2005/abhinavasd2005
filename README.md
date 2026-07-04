@@ -23,51 +23,10 @@
 
 <br/>
 
-## About Me
 
-- 🎓 Final year **B.Tech in Electrical Engineering** at **NIT Silchar** (2023 – 2027)
--  Focused on **Java backend development** and **distributed, event-driven systems**
--  Competitive programmer — **LeetCode Knight**, peak rating **1910**, top **4%** globally
-- 📫 Reach me at **abhinavasd2005@outlook.com**
 
 <br/>
 
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 💳 [FinFlow — Concurrent Payment Processing System](https://github.com/abhinavasd2005/FinFlow-)
-
-A fintech payment platform supporting wallet creation, secure fund transfers, transaction history, and JWT-based authentication with User/Admin roles.
-
-- Concurrency-safe transaction processing with locking, idempotency protection & queue-based processing
-- Admin fraud-monitoring module with alerting and wallet freeze/unfreeze controls
-- Load-tested with Apache JMeter — deadlock-safe transfers with balanced concurrency, achieving **~95 requests/sec**
-
-**Stack:** Java · Spring Boot · Spring Security · JWT · Hibernate/JPA · MySQL · Maven
-
-
-
-</td>
-<td width="50%" valign="top">
-
-### 📦 [Kafka Order Processing System](https://github.com/abhinavasd2005/Kafka-order-processing-Microservice)
-
-A distributed, event-driven order processing platform built with Apache Kafka and Spring Boot, running independently deployable microservices.
-
-- Idempotent consumers, multi-stage retry topics, Dead Letter Queue (DLQ) & replay mechanisms
-- Horizontal scalability via Kafka partitioning, consumer groups & automatic rebalancing
-- Fully containerized with multi-stage Docker builds, Docker Compose & Kafka UI for monitoring
-
-**Stack:** Java · Spring Boot · Apache Kafka · MySQL · Docker · Maven
-
-
-
-</td>
-</tr>
-</table>
 
 <br/>
 
